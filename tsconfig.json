@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    /* Base Options */
+    "target": "ES2020", // Target latest modern ECMAScript features
+    "module": "CommonJS", // Use CommonJS module system for Node.js
+    "outDir": "./dist", // Redirect output structure to the directory
+
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+
+    "rootDir": "./src", // Specify the root directory of input files
+
+    /* Strict Type-Checking Options */
+    "strict": true, // Enable all strict type-checking options
+
+    /* Module Resolution Options */
+    "moduleResolution": "node", // Specify module resolution strategy
+    "esModuleInterop": true, // Enables compatibility with CommonJS modules
+
+    /* Advanced Options */
+    "skipLibCheck": true, // Skip type checking of declaration files
+    "forceConsistentCasingInFileNames": true // Disallow inconsistently-cased references to the same file
+  },
+  "include": ["src/**/*", "src/index.ts"] // Which files to include in compilation
+}
